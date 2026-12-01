@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="30초 견적서(QuickQuote) 앱의 개인정보처리방침">
+<title>30초 견적서 개인정보처리방침</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* 레이아웃: 한 줄 문서 열(최대 720px) + 위쪽 요약 띠. 법적 문서라 번호는 실제 조항 순서 */
+:root {
+  --bg: #f7f6f2;
+  --paper: #ffffff;
+  --ink: #16181c;
+  --muted: #5a5e66;
+  --navy: #14294b;
+  --gold: #7a5714;
+  --rule: #dad7cf;
+  --chip: #eef2f7;
+  --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1115; --paper: #17191e; --ink: #e4e3df; --muted: #a9acb3;
+    --navy: #b7cbea; --gold: #e2c27a; --rule: #33363c; --chip: #1f2a3a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1115; --paper: #17191e; --ink: #e4e3df; --muted: #a9acb3;
+  --navy: #b7cbea; --gold: #e2c27a; --rule: #33363c; --chip: #1f2a3a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.75;
+  padding-inline: 16px; padding-block: 32px 64px;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+.doc { max-width: 720px; margin: 0 auto; display: grid; gap: 28px; }
+header { display: grid; gap: 6px; }
+.app { color: var(--gold); font-weight: 700; font-size: 14px; letter-spacing: .06em; }
+h1 { margin: 0; font-size: clamp(26px, 5vw, 34px); line-height: 1.3; color: var(--navy); text-wrap: balance; }
+.meta { color: var(--muted); font-size: 14px; }
+.summary {
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 14px;
+  padding: 18px 20px; display: grid; gap: 12px;
+}
+.summary h2 { margin: 0; font-size: 16px; color: var(--navy); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.chips li { background: var(--chip); color: var(--navy); border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 500; }
+.summary p { margin: 0; color: var(--muted); font-size: 15px; }
+nav ol { margin: 0; padding-left: 1.4em; columns: 2 220px; column-gap: 24px; font-size: 15px; }
+nav a { color: var(--navy); text-decoration: none; }
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+section { display: grid; gap: 8px; }
+h2 { margin: 0; font-size: 19px; color: var(--navy); scroll-margin-top: 16px; }
+p, ul { margin: 0; }
+ul { padding-left: 1.2em; display: grid; gap: 4px; }
+.k { font-weight: 700; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--paper); }
+.tablewrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 10px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+th { color: var(--muted); font-weight: 500; white-space: nowrap; width: 9em; }
+tr:last-child th, tr:last-child td { border-bottom: 0; }
+.contact {
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 16px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+}
+.contact .mail { font-weight: 700; color: var(--navy); user-select: all; }
+button {
+  font: inherit; font-size: 14px; border: 1px solid var(--rule); background: var(--bg); color: var(--ink);
+  border-radius: 8px; padding: 8px 14px; cursor: pointer;
+}
+button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 4px 0; }
+.en { color: var(--muted); font-size: 15px; }
+.en h2 { color: var(--muted); font-size: 16px; }
+footer { color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<main class="doc">
+  <header>
+    <div class="app">30초 견적서 · QuickQuote</div>
+    <h1>개인정보처리방침</h1>
+    <div class="meta">시행일 2026년 12월 1일 · 앱 버전 1.2.0 기준</div>
+  </header>
+
+  <div class="summary">
+    <h2>한눈에 보기</h2>
+    <ul class="chips">
+      <li>회원가입 없음</li>
+      <li>개발자 서버로 전송 없음</li>
+      <li>입력한 정보는 외부로 보내지 않음</li>
+      <li>모든 정보는 내 휴대폰에만 저장</li>
+    </ul>
+    <p>30초 견적서는 사용자가 입력한 정보를 휴대폰 안에만 저장합니다. 개발자는 사용자가 입력한 정보를 볼 수도, 받을 수도 없습니다.</p>
+  </div>
+
+  <nav aria-label="목차">
+    <ol>
+      <li><a href="#s1">처리하는 정보</a></li>
+      <li><a href="#s2">처리 목적</a></li>
+      <li><a href="#s3">보관 기간과 파기</a></li>
+      <li><a href="#s4">제3자 제공과 위탁</a></li>
+      <li><a href="#s5">앱 권한과 기기 기능</a></li>
+      <li><a href="#s6">결제</a></li>
+      <li><a href="#s7">이용자의 권리</a></li>
+      <li><a href="#s8">안전성 확보 조치</a></li>
+      <li><a href="#s9">아동의 개인정보</a></li>
+      <li><a href="#s10">개인정보 보호책임자</a></li>
+      <li><a href="#s11">방침의 변경</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <h2>1. 처리하는 정보</h2>
+    <p>앱은 사용자가 견적서를 만들기 위해 <span class="k">직접 입력하거나 고른 정보만</span> 휴대폰에 저장합니다. 자동으로 수집하는 정보(광고 ID, 위치, 연락처, 기기 식별자 등)는 없습니다.</p>
+    <div class="tablewrap">
+      <table>
+        <tr><th>사업자 정보</th><td>상호, 대표자, 사업자등록번호, 업태·종목, 전화, 팩스, 이메일, 주소, 홈페이지·SNS, 입금 계좌, 직접 추가한 항목, 견적서 하단 안내문, 회사 로고와 직인(도장)·대표 서명 이미지</td></tr>
+        <tr><th>고객 정보</th><td>고객명, 전화번호, 이메일, 주소, 메모</td></tr>
+        <tr><th>견적·청구 정보</th><td>품목, 수량, 단가, 금액, 세금·할인·계약금, 결제조건, 메모, 현장명·공사 기간 등 추가 항목, 진행 상태</td></tr>
+        <tr><th>사진·서명</th><td>사용자가 고른 현장 사진, 현장에서 받은 고객 서명 이미지</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2>2. 처리 목적</h2>
+    <p>위 정보는 견적서·청구서 작성, PDF 만들기, 사용자가 원하는 앱으로 견적서 보내기, 견적 목록과 이번 달 요약 보여주기에만 쓰입니다. 광고나 마케팅, 분석 목적으로 쓰지 않습니다.</p>
+  </section>
+
+  <section id="s3">
+    <h2>3. 보관 기간과 파기</h2>
+    <ul>
+      <li>정보는 휴대폰의 앱 전용 저장공간에 보관되며, 사용자가 지우기 전까지 남아 있습니다.</li>
+      <li>견적서, 고객, 품목은 앱 안에서 하나씩 지울 수 있습니다.</li>
+      <li>앱을 삭제하거나 휴대폰 설정에서 앱 데이터를 지우면 모든 정보가 함께 삭제됩니다.</li>
+      <li>사용자가 만든 백업 파일과 저장한 PDF는 사용자가 고른 위치에 저장되며, 그 파일은 사용자가 직접 관리·삭제합니다.</li>
+    </ul>
+  </section>
+
+  <section id="s4">
+    <h2>4. 제3자 제공과 위탁</h2>
+    <p>개발자는 정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 사용자가 [보내기]를 눌러 직접 고른 앱(카카오톡, 문자, 이메일, 클라우드 등)으로 보내는 견적서 PDF는 사용자의 선택에 따른 전송이며, 그 이후에는 해당 앱과 받는 사람의 정책을 따릅니다.</p>
+  </section>
+
+  <section id="s5">
+    <h2>5. 앱 권한과 기기 기능</h2>
+    <ul>
+      <li><span class="k">위치, 연락처, 마이크, 저장소 권한을 요청하지 않습니다.</span> 인터넷 권한은 Google Play 결제(프리미엄 구매·복원)에만 쓰이며, 사용자가 입력한 정보는 보내지 않습니다.</li>
+      <li><span class="k">사진</span>: Android 사진 선택기를 사용해 사용자가 고른 사진만 가져오며, 갤러리 전체에 접근하지 않습니다. 가져온 사진은 줄여서 앱 안에만 저장합니다.</li>
+      <li><span class="k">음성 입력</span>: [말로 입력]을 누르면 휴대폰에 설치된 음성 인식 서비스(예: Google 음성 인식)가 실행됩니다. 음성 처리는 해당 서비스 제공자의 정책을 따르며, 앱은 녹음 파일을 저장하지 않고 인식된 글자만 받아 품목 초안을 만듭니다.</li>
+      <li><span class="k">파일 저장·불러오기</span>: PDF 저장, 백업, 엑셀(CSV) 내보내기는 Android 파일 선택 화면에서 사용자가 위치를 고를 때만 이루어집니다.</li>
+    </ul>
+  </section>
+
+  <section id="s6">
+    <h2>6. 결제</h2>
+    <p>프리미엄 기능의 결제는 Google Play 결제를 통해 처리됩니다. 카드 번호 등 결제 정보는 Google이 처리하며 개발자에게 전달되지 않습니다. 결제와 관련된 정보는 Google 개인정보처리방침을 따릅니다.</p>
+  </section>
+
+  <section id="s7">
+    <h2>7. 이용자의 권리</h2>
+    <p>모든 정보가 사용자의 휴대폰에만 있으므로, 사용자는 언제든지 앱 안에서 직접 정보를 열람·수정·삭제할 수 있습니다. 개발자는 사용자의 정보를 보관하지 않으므로 대신 열람하거나 삭제해 드릴 정보가 없습니다. 궁금한 점은 아래 연락처로 문의해 주세요.</p>
+  </section>
+
+  <section id="s8">
+    <h2>8. 안전성 확보 조치</h2>
+    <ul>
+      <li>정보는 다른 앱이 접근할 수 없는 앱 전용 저장공간에 저장됩니다.</li>
+      <li>앱은 사용자가 입력한 정보를 개발자 서버나 외부 서버로 보내지 않습니다.</li>
+      <li>휴대폰 분실에 대비해 화면 잠금을 사용하고, 중요한 데이터는 백업 파일을 만들어 두기를 권합니다.</li>
+    </ul>
+  </section>
+
+  <section id="s9">
+    <h2>9. 아동의 개인정보</h2>
+    <p>이 앱은 사업자·프리랜서를 위한 업무용 앱으로, 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+  </section>
+
+  <section id="s10">
+    <h2>10. 개인정보 보호책임자</h2>
+    <div class="contact">
+      <span>30초 견적서 개발자</span>
+      <span class="mail" id="mail">himan98hkt@naver.com</span>
+      <button type="button" id="copy">이메일 복사</button>
+    </div>
+  </section>
+
+  <section id="s11">
+    <h2>11. 방침의 변경</h2>
+    <p>이 방침이 바뀌면 앱 업데이트 안내와 이 페이지를 통해 알려 드립니다. 바뀐 내용은 이 페이지에 적힌 시행일부터 적용됩니다.</p>
+  </section>
+
+  <hr>
+
+  <section class="en" lang="en">
+    <h2>Summary in English</h2>
+    <p>QuickQuote (30초 견적서) has no account system and no developer server. Network access is used only for Google Play billing. Everything you enter (business details, customers, quotes, photos and signatures) is stored only on your device and is never sent to the developer. Photos come only from the system photo picker. Voice input uses the device's speech recognition service. PDFs are sent only to apps you choose. Uninstalling the app or clearing its data deletes everything. Payments, when available, are handled by Google Play. Contact: himan98hkt@naver.com</p>
+  </section>
+
+  <footer>© 2026 30초 견적서. 이 페이지는 앱의 실제 동작(앱 버전 1.0.1)을 기준으로 작성되었습니다.</footer>
+</main>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy');
+    var mail = document.getElementById('mail');
+    btn.addEventListener('click', function () {
+      var text = mail.textContent.trim();
+      function selectIt() {
+        var r = document.createRange(); r.selectNodeContents(mail);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        btn.textContent = '선택됨, 복사하세요';
+      }
+      try {
+        navigator.clipboard.writeText(text).then(function () { btn.textContent = '복사됨'; }, selectIt);
+      } catch (e) { selectIt(); }
+    });
+  })();
+</script>
+</body>
+</html>
